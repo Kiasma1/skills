@@ -46,11 +46,11 @@
     },
     {
       "name": "youtube-bilibili-bilingual",
-      "source": "Kiasma1/youtube-bilibili-bilingual",
-      "path": "SKILL.md",
+      "source": "Kiasma1/skills",
+      "path": "skills/youtube-bilibili-bilingual/SKILL.md",
       "group": "自建与维护",
       "enabled": true,
-      "note": "Kiasma 自建"
+      "note": "仓库内置：YouTube 转 B 站双语硬字幕投稿"
     },
     {
       "name": "sansheng-distill",

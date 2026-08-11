@@ -47,6 +47,18 @@ test("catalog contains the self-hosted and path-specific skill sources", async (
 	assert.match(localSkill, /^---\r?\nname: choose-products-rationally\r?$/m);
 	assert.deepEqual(
 		{
+			source: byName.get("youtube-bilibili-bilingual")?.source,
+			path: byName.get("youtube-bilibili-bilingual")?.path,
+		},
+		{
+			source: "Kiasma1/skills",
+			path: "skills/youtube-bilibili-bilingual/SKILL.md",
+		},
+	);
+	const youtubeSkill = await readFile(join(root, byName.get("youtube-bilibili-bilingual").path), "utf8");
+	assert.match(youtubeSkill, /^---\r?\nname: youtube-bilibili-bilingual\r?$/m);
+	assert.deepEqual(
+		{
 			source: byName.get("leader")?.source,
 			path: byName.get("leader")?.path,
 		},
