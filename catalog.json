@@ -53,6 +53,14 @@
       "note": "社区维护版本"
     },
     {
+      "name": "distill-information",
+      "source": "Kiasma1/skills",
+      "path": "skills/distill-information/SKILL.md",
+      "group": "自建与维护",
+      "enabled": true,
+      "note": "深度信息降噪与逻辑分析"
+    },
+    {
       "name": "leader",
       "source": "KKKKhazix/khazix-skills",
       "path": "leader/SKILL.md",

@@ -1,6 +1,6 @@
 # AI Agent Skills 与生态工具清单
 
-> 最后更新：2026-08-04 00:05（中国标准时间）
+> 最后更新：2026-08-11 15:16（中国标准时间）
 > 维护者：[@Kiasma1](https://github.com/Kiasma1)
 
 这是我的 Agent 能力索引：记录我拥有的项目、当前可用的 skills，以及支撑它们的工具。按任务取用，而不是追求安装数量。
@@ -54,7 +54,7 @@ pi install git:github.com/Kiasma1/skills
 /kiasma-skills sync         # 更新全局 Skills，并补装清单新增项
 ```
 
-安装器以 [`catalog.json`](catalog.json) 为唯一机器可读来源，默认把 34 个活跃 Skill 安装到 `~/.agents/skills`，供 Pi 和其他兼容 Agent 共用。它不会安装历史 `superpowers`、插件/MCP 或平台内置 `dataviz`，也不会删除清单之外的 Skill。
+安装器以 [`catalog.json`](catalog.json) 为唯一机器可读来源，默认把 35 个活跃 Skill 安装到 `~/.agents/skills`，供 Pi 和其他兼容 Agent 共用。它不会安装历史 `superpowers`、插件/MCP 或平台内置 `dataviz`，也不会删除清单之外的 Skill。
 
 > **安全与版本策略**：当前策略是跟随各上游默认分支最新版，因此不可完全复现。第三方 Skill 可能包含可执行脚本；安装或同步前会汇总来源并要求一次确认。安装器本身只调用 `npx skills` 获取 Skill，不主动执行 Skill 自带脚本或依赖安装。
 
@@ -65,6 +65,7 @@ pi install git:github.com/Kiasma1/skills
 | 项目 | 状态 | 用途 |
 |---|---|---|
 | [skills](https://github.com/Kiasma1/skills) | 创建 | 本仓库：Agent skills、插件与运行环境状态索引。<br><strong>大白话：</strong>我的 AI 工具箱目录，想找什么能力先来这里看。 |
+| [distill-information](https://github.com/Kiasma1/skills/tree/main/skills/distill-information) | 创建 | 深度信息降噪、逻辑拆解、逐字稿评估与因果可视化。<br><strong>大白话：</strong>把长文、报告或视频字幕里的废话滤掉，只留下事实、逻辑、盲点和真正值得追问的问题。 |
 | [lzc-explain-words](https://github.com/Kiasma1/lzc-explain-words) | 创建 | 英文词源、语义辨析、词卡与离线 HTML 渲染。<br><strong>大白话：</strong>查一个词不只给翻译，还讲它从哪来、怎么用、和近义词差在哪。 |
 | [lxgw-screen-typography](https://github.com/Kiasma1/lxgw-screen-typography) | 创建 | Codex 中文屏幕排版与字体混排。<br><strong>大白话：</strong>让中文网页和软件界面更耐看，不再像默认字体随便堆出来的。 |
 | [understand-learn](https://github.com/Kiasma1/understand-learn) | 创建 | 预测—验证式交互代码学习。<br><strong>大白话：</strong>让 AI 像老师一样边问边教，而不是直接把答案甩给你。 |
@@ -84,6 +85,7 @@ pi install git:github.com/Kiasma1/skills
 | `understand-learn` | 以练习和反馈驱动的方式理解代码库或技术概念。<br><strong>大白话：</strong>AI 不替你做题，而是一步步带你真正学会。 |
 | `youtube-bilibili-bilingual` | 将公开视频处理为可发布的 B 站双语内容。<br><strong>大白话：</strong>自动处理下载、字幕、压制和投稿这条流水线。 |
 | `sansheng-distill` | 将书籍、视频或播客蒸馏成有来源的可执行知识。<br><strong>大白话：</strong>替你啃长内容，最后交付一份有出处、能复用的精华。 |
+| `distill-information` | 对长文、会议记录、数据报告与视频逐字稿进行信息降噪、逻辑拆解和因果可视化。<br><strong>大白话：</strong>滤掉营销话术和重复表达，只留下事实、推导、证据缺口与一个值得行动的尖锐问题。 |
 | `leader` | 先实测代码库并补充必要调研，再把一句话想法写成不超过 4000 字符、可直接交给 agent 独立执行的目标任务书，包含边界、验收、防作弊与断点续跑。<br><strong>大白话：</strong>你只管说想做什么，它负责查清情况、问几个关键问题，再写出一份可以直接复制给 AI 开工并用来验收的任务书。<br><strong>来源：</strong>[KKKKhazix/khazix-skills · leader](https://github.com/KKKKhazix/khazix-skills/tree/main/leader)。 |
 
 ### 工程规范 · Agent Skills Garden

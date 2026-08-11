@@ -1,0 +1,4 @@
+interface:
+  display_name: "深度信息降噪"
+  short_description: "提炼文本、数据与视频逐字稿的事实、逻辑、盲点与因果图"
+  default_prompt: "使用 $distill-information 分析以下材料，提取核心事实、逻辑链与盲点。"
