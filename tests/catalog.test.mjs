@@ -8,10 +8,10 @@ import { loadCatalog } from "../extensions/kiasma-skills-core.js";
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const catalogPath = join(root, "catalog.json");
 
-test("catalog is valid, unique, and contains only the 36 active installable skills", async () => {
+test("catalog is valid, unique, and contains only the 37 active installable skills", async () => {
 	const catalog = await loadCatalog(catalogPath);
-	assert.equal(catalog.skills.length, 36);
-	assert.equal(new Set(catalog.skills.map((skill) => skill.name)).size, 36);
+	assert.equal(catalog.skills.length, 37);
+	assert.equal(new Set(catalog.skills.map((skill) => skill.name)).size, 37);
 	assert.ok(catalog.skills.every((skill) => skill.enabled));
 
 	const names = new Set(catalog.skills.map((skill) => skill.name));
@@ -82,6 +82,18 @@ test("catalog contains the self-hosted and path-specific skill sources", async (
 			path: "skills/engineering/research/SKILL.md",
 		},
 	);
+	assert.deepEqual(
+		{
+			source: byName.get("system-logic-architect")?.source,
+			path: byName.get("system-logic-architect")?.path,
+		},
+		{
+			source: "Kiasma1/skills",
+			path: "skills/system-logic-architect/SKILL.md",
+		},
+	);
+	const systemSkillText = await readFile(join(root, byName.get("system-logic-architect").path), "utf8");
+	assert.match(systemSkillText, /^name:\s*system-logic-architect$/m);
 });
 
 test("package manifest exposes only the intended Pi extension", async () => {
