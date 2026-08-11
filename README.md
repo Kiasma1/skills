@@ -80,6 +80,7 @@ pi install git:github.com/Kiasma1/skills
 
 | Skill / 项目 | 适用场景 |
 |---|---|
+| [`choose-products-rationally`](./skills/choose-products-rationally/) | 基于预算、底层参数、可靠证据和总持有成本比较软硬件、耗材、软件与服务。<br><strong>大白话：</strong>过滤品牌与营销噪音，告诉你该买什么、多少钱值得买，以及什么时候干脆别买。 |
 | `lzc-explain-words` | 深入解释英文词汇并生成可阅读、可保存的词卡。<br><strong>大白话：</strong>把普通词典的一行释义，升级成一张真正能把词学明白的卡片。 |
 | `lxgw-screen-typography` | 为网页或界面建立舒适、统一的中西文排版。<br><strong>大白话：</strong>帮界面选对字体、字号和间距，让中文阅读更舒服。 |
 | `understand-learn` | 以练习和反馈驱动的方式理解代码库或技术概念。<br><strong>大白话：</strong>AI 不替你做题，而是一步步带你真正学会。 |
