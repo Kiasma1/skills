@@ -1,6 +1,6 @@
 # AI Agent Skills 与生态工具清单
 
-> 最后更新：2026-08-11 15:16（中国标准时间）
+> 最后更新：2026-08-11 15:24（中国标准时间）
 > 维护者：[@Kiasma1](https://github.com/Kiasma1)
 
 这是我的 Agent 能力索引：记录我拥有的项目、当前可用的 skills，以及支撑它们的工具。按任务取用，而不是追求安装数量。
@@ -54,7 +54,7 @@ pi install git:github.com/Kiasma1/skills
 /kiasma-skills sync         # 更新全局 Skills，并补装清单新增项
 ```
 
-安装器以 [`catalog.json`](catalog.json) 为唯一机器可读来源，默认把 35 个活跃 Skill 安装到 `~/.agents/skills`，供 Pi 和其他兼容 Agent 共用。它不会安装历史 `superpowers`、插件/MCP 或平台内置 `dataviz`，也不会删除清单之外的 Skill。
+安装器以 [`catalog.json`](catalog.json) 为唯一机器可读来源，默认把 36 个活跃 Skill 安装到 `~/.agents/skills`，供 Pi 和其他兼容 Agent 共用。它不会安装历史 `superpowers`、插件/MCP 或平台内置 `dataviz`，也不会删除清单之外的 Skill。
 
 > **安全与版本策略**：当前策略是跟随各上游默认分支最新版，因此不可完全复现。第三方 Skill 可能包含可执行脚本；安装或同步前会汇总来源并要求一次确认。安装器本身只调用 `npx skills` 获取 Skill，不主动执行 Skill 自带脚本或依赖安装。
 
@@ -80,6 +80,7 @@ pi install git:github.com/Kiasma1/skills
 
 | Skill / 项目 | 适用场景 |
 |---|---|
+| [`choose-products-rationally`](./skills/choose-products-rationally/) | 基于预算、底层参数、可靠证据和总持有成本比较软硬件、耗材、软件与服务。<br><strong>大白话：</strong>过滤品牌与营销噪音，告诉你该买什么、多少钱值得买，以及什么时候干脆别买。 |
 | `lzc-explain-words` | 深入解释英文词汇并生成可阅读、可保存的词卡。<br><strong>大白话：</strong>把普通词典的一行释义，升级成一张真正能把词学明白的卡片。 |
 | `lxgw-screen-typography` | 为网页或界面建立舒适、统一的中西文排版。<br><strong>大白话：</strong>帮界面选对字体、字号和间距，让中文阅读更舒服。 |
 | `understand-learn` | 以练习和反馈驱动的方式理解代码库或技术概念。<br><strong>大白话：</strong>AI 不替你做题，而是一步步带你真正学会。 |

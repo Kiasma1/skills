@@ -13,6 +13,14 @@
   ],
   "skills": [
     {
+      "name": "choose-products-rationally",
+      "source": "Kiasma1/skills",
+      "path": "skills/choose-products-rationally/SKILL.md",
+      "group": "自建与维护",
+      "enabled": true,
+      "note": "基于证据、预算和总持有成本进行理性选购"
+    },
+    {
       "name": "lzc-explain-words",
       "source": "Kiasma1/lzc-explain-words",
       "path": "SKILL.md",

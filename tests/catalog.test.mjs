@@ -8,10 +8,10 @@ import { loadCatalog } from "../extensions/kiasma-skills-core.js";
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const catalogPath = join(root, "catalog.json");
 
-test("catalog is valid, unique, and contains only the 35 active installable skills", async () => {
+test("catalog is valid, unique, and contains only the 36 active installable skills", async () => {
 	const catalog = await loadCatalog(catalogPath);
-	assert.equal(catalog.skills.length, 35);
-	assert.equal(new Set(catalog.skills.map((skill) => skill.name)).size, 35);
+	assert.equal(catalog.skills.length, 36);
+	assert.equal(new Set(catalog.skills.map((skill) => skill.name)).size, 36);
 	assert.ok(catalog.skills.every((skill) => skill.enabled));
 
 	const names = new Set(catalog.skills.map((skill) => skill.name));
@@ -20,7 +20,7 @@ test("catalog is valid, unique, and contains only the 35 active installable skil
 	}
 });
 
-test("catalog contains the path-specific local and upstream sources", async () => {
+test("catalog contains the self-hosted and path-specific skill sources", async () => {
 	const catalog = await loadCatalog(catalogPath);
 	const byName = new Map(catalog.skills.map((skill) => [skill.name, skill]));
 	assert.deepEqual(
@@ -33,6 +33,18 @@ test("catalog contains the path-specific local and upstream sources", async () =
 			path: "skills/distill-information/SKILL.md",
 		},
 	);
+	assert.deepEqual(
+		{
+			source: byName.get("choose-products-rationally")?.source,
+			path: byName.get("choose-products-rationally")?.path,
+		},
+		{
+			source: "Kiasma1/skills",
+			path: "skills/choose-products-rationally/SKILL.md",
+		},
+	);
+	const localSkill = await readFile(join(root, byName.get("choose-products-rationally").path), "utf8");
+	assert.match(localSkill, /^---\r?\nname: choose-products-rationally\r?$/m);
 	assert.deepEqual(
 		{
 			source: byName.get("leader")?.source,

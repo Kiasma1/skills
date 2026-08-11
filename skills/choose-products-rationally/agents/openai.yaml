@@ -1,0 +1,4 @@
+interface:
+  display_name: "理性产品选购"
+  short_description: "基于预算、底层参数和可核验证据筛选软硬件、耗材与软件服务"
+  default_prompt: "Use $choose-products-rationally to compare products under my real budget and recommend only evidence-backed options."
