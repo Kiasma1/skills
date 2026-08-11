@@ -8,10 +8,10 @@ import { loadCatalog } from "../extensions/kiasma-skills-core.js";
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const catalogPath = join(root, "catalog.json");
 
-test("catalog is valid, unique, and contains only the 34 active installable skills", async () => {
+test("catalog is valid, unique, and contains only the 35 active installable skills", async () => {
 	const catalog = await loadCatalog(catalogPath);
-	assert.equal(catalog.skills.length, 34);
-	assert.equal(new Set(catalog.skills.map((skill) => skill.name)).size, 34);
+	assert.equal(catalog.skills.length, 35);
+	assert.equal(new Set(catalog.skills.map((skill) => skill.name)).size, 35);
 	assert.ok(catalog.skills.every((skill) => skill.enabled));
 
 	const names = new Set(catalog.skills.map((skill) => skill.name));
@@ -20,9 +20,19 @@ test("catalog is valid, unique, and contains only the 34 active installable skil
 	}
 });
 
-test("catalog contains the path-specific leader, minimal-diff, and Chinese liquid glass sources", async () => {
+test("catalog contains the path-specific local and upstream sources", async () => {
 	const catalog = await loadCatalog(catalogPath);
 	const byName = new Map(catalog.skills.map((skill) => [skill.name, skill]));
+	assert.deepEqual(
+		{
+			source: byName.get("distill-information")?.source,
+			path: byName.get("distill-information")?.path,
+		},
+		{
+			source: "Kiasma1/skills",
+			path: "skills/distill-information/SKILL.md",
+		},
+	);
 	assert.deepEqual(
 		{
 			source: byName.get("leader")?.source,
