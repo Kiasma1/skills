@@ -1,6 +1,6 @@
 # AI Agent Skills 与生态工具清单
 
-> 最后更新：2026-08-11 15:30（中国标准时间）
+> 最后更新：2026-08-11 16:09（中国标准时间）
 > 维护者：[@Kiasma1](https://github.com/Kiasma1)
 
 这是我的 Agent 能力索引：记录我拥有的项目、当前可用的 skills，以及支撑它们的工具。按任务取用，而不是追求安装数量。
@@ -69,7 +69,7 @@ pi install git:github.com/Kiasma1/skills
 | [lzc-explain-words](https://github.com/Kiasma1/lzc-explain-words) | 创建 | 英文词源、语义辨析、词卡与离线 HTML 渲染。<br><strong>大白话：</strong>查一个词不只给翻译，还讲它从哪来、怎么用、和近义词差在哪。 |
 | [lxgw-screen-typography](https://github.com/Kiasma1/lxgw-screen-typography) | 创建 | 中文屏幕排版与字体混排。<br><strong>大白话：</strong>让中文网页和软件界面更耐看，不再像默认字体随便堆出来的。 |
 | [understand-learn](https://github.com/Kiasma1/understand-learn) | 创建 | 预测—验证式交互代码学习。<br><strong>大白话：</strong>让 AI 像老师一样边问边教，而不是直接把答案甩给你。 |
-| [youtube-bilibili-bilingual](https://github.com/Kiasma1/youtube-bilibili-bilingual) | 创建 | YouTube 下载、双语硬字幕与 B 站投稿工作流。<br><strong>大白话：</strong>给它一个 YouTube 视频，尽量一路处理成能发到 B 站的双语成品。 |
+| [youtube-bilibili-bilingual](https://github.com/Kiasma1/skills/tree/main/skills/youtube-bilibili-bilingual) | 创建 / 仓库内置 | YouTube 下载、双语硬字幕与 B 站投稿工作流。<br><strong>大白话：</strong>给它一个 YouTube 视频，尽量一路处理成能发到 B 站的双语成品。 |
 | [sansheng-distill](https://github.com/Kiasma1/sansheng-distill) | 维护 / 社区复刻 | 多 Agent 书籍、视频蒸馏与交互式 HTML 输出；原项目作者为叁笙。<br><strong>大白话：</strong>让多个 AI 分工读完长内容，提炼重点并做成方便浏览的知识页面。 |
 | [system-logic-architect](https://github.com/Kiasma1/skills/tree/main/skills/system-logic-architect) | 创建 / 仓库内置 | 用现象层碎片做归因、预测和决策链拆解。<br><strong>大白话：</strong>把一段复杂的人和事，拆成事实、机制、趋势和可执行策略。 |
 
@@ -85,7 +85,7 @@ pi install git:github.com/Kiasma1/skills
 | `lzc-explain-words` | 深入解释英文词汇并生成可阅读、可保存的词卡。<br><strong>大白话：</strong>把普通词典的一行释义，升级成一张真正能把词学明白的卡片。 |
 | `lxgw-screen-typography` | 为网页或界面建立舒适、统一的中西文排版。<br><strong>大白话：</strong>帮界面选对字体、字号和间距，让中文阅读更舒服。 |
 | `understand-learn` | 以练习和反馈驱动的方式理解代码库或技术概念。<br><strong>大白话：</strong>AI 不替你做题，而是一步步带你真正学会。 |
-| `youtube-bilibili-bilingual` | 将公开视频处理为可发布的 B 站双语内容。<br><strong>大白话：</strong>自动处理下载、字幕、压制和投稿这条流水线。 |
+| [`youtube-bilibili-bilingual`](./skills/youtube-bilibili-bilingual/) | 将公开视频处理为可发布的 B 站双语内容。<br><strong>大白话：</strong>自动处理下载、字幕、压制和投稿这条流水线。 |
 | `sansheng-distill` | 将书籍、视频或播客蒸馏成有来源的可执行知识。<br><strong>大白话：</strong>替你啃长内容，最后交付一份有出处、能复用的精华。 |
 | `distill-information` | 对长文、会议记录、数据报告与视频逐字稿进行信息降噪、逻辑拆解和因果可视化。<br><strong>大白话：</strong>滤掉营销话术和重复表达，只留下事实、推导、证据缺口与一个值得行动的尖锐问题。 |
 | `system-logic-architect` | 对个人行为、社会互动、组织激励和复杂决策做四层系统拆解：现象、归因、预测、决策。<br><strong>大白话：</strong>不安慰、不玄学，直接把行为背后的机制、后续走势和对冲策略列出来。 |
