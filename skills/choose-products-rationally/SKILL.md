@@ -1,6 +1,6 @@
 ---
 name: choose-products-rationally
-description: Evidence-driven purchase analysis for hardware, tools, consumables, software, and services. Use when users ask what to buy, compare models, judge value, avoid marketing traps, find alternatives, set a stop price, or analyze total ownership cost; triggers include 选购、推荐、对比、值不值、性价比、避坑、平替、一步到位、what should I buy, compare, and best value.
+description: Evidence-driven purchase analysis for hardware, tools, consumables, software, and services. Use when users ask what to buy, compare products before purchasing, judge purchase value, avoid marketing traps, find buying alternatives, set a stop price, or analyze total ownership cost; triggers include 选购、购买推荐、产品对比、值不值、性价比、避坑、平替、一步到位、what should I buy, compare before buying, and best purchase value.
 ---
 
 # Choose Products Rationally
@@ -93,9 +93,9 @@ Do not use fabricated decimal scores. Report prices as `date + channel + landed-
 
 ### 6. Deliver the answer
 
-Lead with one sentence containing the purchase decision, buy price, and no-buy condition. Then use this order:
+Lead with one sentence containing the purchase decision and no-buy condition. Include a buy price only when live pricing is verified; otherwise give a price-check method without inventing an exact number. Then use this order:
 
-1. **Decision** — what to buy, at what price, and when to walk away.
+1. **Decision** — what to buy, the verified buy price or price-check method, and when to walk away.
 2. **Comparison** — at most four candidates with decisive specifications, verified price, primary advantage, fatal drawback, and fit.
 3. **Signal vs. noise** — the 3–5 decisive factors and the marketing claims to ignore.
 4. **Hidden costs and red flags** — at most five items.

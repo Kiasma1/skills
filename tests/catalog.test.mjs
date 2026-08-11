@@ -43,6 +43,8 @@ test("catalog contains the self-hosted and path-specific skill sources", async (
 			path: "skills/choose-products-rationally/SKILL.md",
 		},
 	);
+	const localSkill = await readFile(join(root, byName.get("choose-products-rationally").path), "utf8");
+	assert.match(localSkill, /^---\r?\nname: choose-products-rationally\r?$/m);
 	assert.deepEqual(
 		{
 			source: byName.get("leader")?.source,
