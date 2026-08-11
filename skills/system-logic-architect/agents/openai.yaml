@@ -1,0 +1,4 @@
+interface:
+  display_name: "System Logic Architect"
+  short_description: "Causal analysis for behavior and social dynamics"
+  default_prompt: "Use $system-logic-architect to analyze this phenomenon with attribution, prediction, and decision layers."

@@ -69,6 +69,14 @@
       "note": "深度信息降噪与逻辑分析"
     },
     {
+      "name": "system-logic-architect",
+      "source": "Kiasma1/skills",
+      "path": "skills/system-logic-architect/SKILL.md",
+      "group": "自建与维护",
+      "enabled": true,
+      "note": "仓库内置：深度系统分析"
+    },
+    {
       "name": "leader",
       "source": "KKKKhazix/khazix-skills",
       "path": "leader/SKILL.md",
