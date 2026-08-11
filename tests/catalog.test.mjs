@@ -8,10 +8,10 @@ import { loadCatalog } from "../extensions/kiasma-skills-core.js";
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const catalogPath = join(root, "catalog.json");
 
-test("catalog is valid, unique, and contains only the 37 active installable skills", async () => {
+test("catalog is valid, unique, and contains only the 39 active installable skills", async () => {
 	const catalog = await loadCatalog(catalogPath);
-	assert.equal(catalog.skills.length, 37);
-	assert.equal(new Set(catalog.skills.map((skill) => skill.name)).size, 37);
+	assert.equal(catalog.skills.length, 39);
+	assert.equal(new Set(catalog.skills.map((skill) => skill.name)).size, 39);
 	assert.ok(catalog.skills.every((skill) => skill.enabled));
 
 	const names = new Set(catalog.skills.map((skill) => skill.name));
@@ -57,6 +57,30 @@ test("catalog contains the self-hosted and path-specific skill sources", async (
 	);
 	const youtubeSkill = await readFile(join(root, byName.get("youtube-bilibili-bilingual").path), "utf8");
 	assert.match(youtubeSkill, /^---\r?\nname: youtube-bilibili-bilingual\r?$/m);
+	assert.deepEqual(
+		{
+			source: byName.get("novel-characters")?.source,
+			path: byName.get("novel-characters")?.path,
+		},
+		{
+			source: "Kiasma1/skills",
+			path: "skills/novel-characters/SKILL.md",
+		},
+	);
+	const novelCharactersSkill = await readFile(join(root, byName.get("novel-characters").path), "utf8");
+	assert.match(novelCharactersSkill, /^---\r?\nname: novel-characters\r?$/m);
+	assert.deepEqual(
+		{
+			source: byName.get("novel-outline")?.source,
+			path: byName.get("novel-outline")?.path,
+		},
+		{
+			source: "Kiasma1/skills",
+			path: "skills/novel-outline/SKILL.md",
+		},
+	);
+	const novelOutlineSkill = await readFile(join(root, byName.get("novel-outline").path), "utf8");
+	assert.match(novelOutlineSkill, /^---\r?\nname: novel-outline\r?$/m);
 	assert.deepEqual(
 		{
 			source: byName.get("leader")?.source,
