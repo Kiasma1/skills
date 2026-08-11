@@ -53,6 +53,22 @@
       "note": "仓库内置：YouTube 转 B 站双语硬字幕投稿"
     },
     {
+      "name": "novel-characters",
+      "source": "Kiasma1/skills",
+      "path": "skills/novel-characters/SKILL.md",
+      "group": "AI 短剧制作 · shuohao-skills",
+      "enabled": true,
+      "note": "来源：eternityspring/shuohao-skills；小说角色设定集"
+    },
+    {
+      "name": "novel-outline",
+      "source": "Kiasma1/skills",
+      "path": "skills/novel-outline/SKILL.md",
+      "group": "AI 短剧制作 · shuohao-skills",
+      "enabled": true,
+      "note": "来源：eternityspring/shuohao-skills；小说改编短剧大纲"
+    },
+    {
       "name": "sansheng-distill",
       "source": "Kiasma1/sansheng-distill",
       "path": "skills/sansheng-distill/SKILL.md",

@@ -1,6 +1,6 @@
 # AI Agent Skills 与生态工具清单
 
-> 最后更新：2026-08-11 16:09（中国标准时间）
+> 最后更新：2026-08-11 17:00（中国标准时间）
 > 维护者：[@Kiasma1](https://github.com/Kiasma1)
 
 这是我的 Agent 能力索引：记录我拥有的项目、当前可用的 skills，以及支撑它们的工具。按任务取用，而不是追求安装数量。
@@ -54,7 +54,7 @@ pi install git:github.com/Kiasma1/skills
 /kiasma-skills sync         # 更新全局 Skills，并补装清单新增项
 ```
 
-安装器以 [`catalog.json`](catalog.json) 为唯一机器可读来源，默认把 37 个活跃 Skill 安装到 `~/.agents/skills`，供 Pi 和其他兼容 Agent 共用。它不会安装历史 `superpowers`、插件/MCP 或平台内置 `dataviz`，也不会删除清单之外的 Skill。
+安装器以 [`catalog.json`](catalog.json) 为唯一机器可读来源，默认把 39 个活跃 Skill 安装到 `~/.agents/skills`，供 Pi 和其他兼容 Agent 共用。它不会安装历史 `superpowers`、插件/MCP 或平台内置 `dataviz`，也不会删除清单之外的 Skill。
 
 > **安全与版本策略**：当前策略是跟随各上游默认分支最新版，因此不可完全复现。第三方 Skill 可能包含可执行脚本；安装或同步前会汇总来源并要求一次确认。安装器本身只调用 `npx skills` 获取 Skill，不主动执行 Skill 自带脚本或依赖安装。
 
@@ -90,6 +90,15 @@ pi install git:github.com/Kiasma1/skills
 | `distill-information` | 对长文、会议记录、数据报告与视频逐字稿进行信息降噪、逻辑拆解和因果可视化。<br><strong>大白话：</strong>滤掉营销话术和重复表达，只留下事实、推导、证据缺口与一个值得行动的尖锐问题。 |
 | `system-logic-architect` | 对个人行为、社会互动、组织激励和复杂决策做四层系统拆解：现象、归因、预测、决策。<br><strong>大白话：</strong>不安慰、不玄学，直接把行为背后的机制、后续走势和对冲策略列出来。 |
 | `leader` | 先实测代码库并补充必要调研，再把一句话想法写成不超过 4000 字符、可直接交给 agent 独立执行的目标任务书，包含边界、验收、防作弊与断点续跑。<br><strong>大白话：</strong>你只管说想做什么，它负责查清情况、问几个关键问题，再写出一份可以直接复制给 AI 开工并用来验收的任务书。<br><strong>来源：</strong>[KKKKhazix/khazix-skills · leader](https://github.com/KKKKhazix/khazix-skills/tree/main/leader)。 |
+
+### AI 短剧制作 · shuohao-skills
+
+来源：[eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills)，Apache-2.0；导入目录保留原 `LICENSE` 与 `NOTICE`。
+
+| Skill | 适用场景 |
+|---|---|
+| [`novel-characters`](./skills/novel-characters/) | 从小说或短故事中拆出角色表、人物画像、形象提示词、音色提示词和角色设定图。<br><strong>大白话：</strong>把小说人物整理成可直接用于 AI 短剧制作的角色设定集。 |
+| [`novel-outline`](./skills/novel-outline/) | 将小说改编为短剧大纲五件套，并用脚本检查角色、场景、爽点间隔和分集钩子。<br><strong>大白话：</strong>把小说拆成能开工制作的短剧大纲，还会自动检查结构漏洞。 |
 
 ### 工程规范 · Agent Skills Garden
 
