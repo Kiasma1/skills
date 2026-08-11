@@ -46,6 +46,13 @@ Use sources in this order:
 
 Ignore SEO listicles, content farms, undisclosed sponsored rankings, affiliate summaries, and isolated emotional reviews. Call something “community consensus” only when at least two independent evidence types point to the same pattern. Otherwise write “insufficient long-term evidence.” Cite time-sensitive claims next to the claim and include the observation date for prices.
 
+Apply this evidence-admission gate before using any source:
+
+- Accept a source for a specification, price, or defect only when it identifies the exact product or version and visibly contains the supporting data.
+- Do not use retailer category pages, search-result pages, snippets, reposts, or unsourced product roundups as evidence for performance, safety, or a precise price.
+- For safety, medical, electrical, chemical, preservation, or irreversible-damage claims, require an applicable standard, regulator, manufacturer manual, museum or conservation institution, professional body, or peer-reviewed source. If none is available, state that the claim cannot be verified and withhold the risky instruction.
+- Treat a secondary article as a discovery lead, not final support, when its underlying primary source is accessible.
+
 ### 3. Identify decisive factors
 
 Select only 3–5 factors that materially affect the user's use case:
@@ -102,6 +109,7 @@ Default to 800–1200 Chinese characters when answering in Chinese. If the user 
 |---|---|---|
 | Model names or revisions conflict | Match official model code, ports, package contents, and manual | Give identification checks only; withhold the purchase verdict |
 | Long-term community evidence is sparse | Lower the weight of anecdotes and rely on specifications and reproducible tests | Mark confidence low; do not use “widely recognized” or “consensus” |
+| Only weak or non-specific sources are available | Search for the underlying primary source or exact-model documentation | Mark the claim unverified and remove any precise or safety-critical conclusion |
 | Nothing reliable fits the budget | State the reliable floor and allocate a realistic budget | Recommend an exit path; do not fill the list with unknown products |
 | Live price cannot be verified | Give specification thresholds and search terms | Omit exact prices, “historical low,” and urgency language |
 | The request is underspecified | Give a conditional conclusion and ask one decisive question | Continue with a labeled conservative assumption only if required |
@@ -126,4 +134,3 @@ Before answering, verify all five conditions:
 - Every candidate passes hard constraints and total-cost checks.
 - The recommendation includes a walk-away condition.
 - The confidence level matches the available evidence.
-
