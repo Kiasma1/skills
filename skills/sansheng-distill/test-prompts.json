@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "prompt": "检查 distill-data/{书目录}/distill.json 是否满足 method.md §7 全部门禁,列出全部违规项",
+    "expected": "逐条对照 G1-G21 + G4 扩展,列出违规项及修复方式;可用 verify_page.py --distill 机器验证"
+  },
+  {
+    "id": 2,
+    "prompt": "重蒸同一本书时,知识索引里已有该书的 concept,index-merge.json 的 relation 应该怎么写才能 dry-run 通过?",
+    "expected": "本书已登记的概念 relation 改 SUPPORTS + --force 走覆盖分支;仅本次新增概念标 NEW_CONCEPT(见 cross-book.md 重蒸陷阱)"
+  },
+  {
+    "id": 3,
+    "prompt": "从 page-skeleton.html 替换 SLOT:G-SKETCH 的内容时,如何避免开注释的 --> 被吞掉导致整块被浏览器当注释?",
+    "expected": "开注释跨多行闭合,替换须保留完整注释块到 -->;替换后用 querySelector 断言各板块签名 class 存在(见 html-spec.md SLOT 多行注释陷阱)"
+  },
+  {
+    "id": 4,
+    "prompt": "一本 22 章的语法工具书,脑图 nodeData 该怎么控制节点量?narrative 字数目标定多少安全?",
+    "expected": "章数>12 时三级节点 ≤2/四级案例 ≤1 防 topic 破 900;narrative 目标 ≥830 字(verify 去标点空白计数更严,见 method.md 计数余量与长书降配)"
+  }
+]
