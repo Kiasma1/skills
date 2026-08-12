@@ -1,11 +1,13 @@
 # AI Agent Skills 与生态工具清单
 
-> 最后更新：2026-08-11 17:00（中国标准时间）
+> 最后更新：2026-08-13（中国标准时间）
 > 维护者：[@Kiasma1](https://github.com/Kiasma1)
 
 这是我的 Agent 能力索引：记录我拥有的项目、当前可用的 skills，以及支撑它们的工具。按任务取用，而不是追求安装数量。
 
 > **当前原则**：优先使用轻量 skill、合适工具和明确验收标准。~~superpowers~~ 仅保留为历史参考，不再是默认工作流或新机复刻项。
+>
+> **职责定位 (capability layer)**：本仓库是 Skill 能力库、Skill catalog、Skill 安装与同步的**唯一事实来源**。`catalog.json` 是权威清单，`extensions/kiasma-skills.ts` 是安装器。Pi 发行版 (`Kiasma1/pi-own`) 只负责 runtime/distribution，通过 `git:github.com/Kiasma1/skills` 引用本仓库，不再维护自己的 Skill 实体副本。新机器恢复流程见 [pi-own README](https://github.com/Kiasma1/pi-own)：clone pi-own → 恢复配置 → 安装本仓库 → 由 catalog 同步 skills。
 
 ## 当前环境快照
 
@@ -144,6 +146,8 @@ pi install git:github.com/Kiasma1/skills
 | `triage` → `wayfinder` | `triage` 适合给单个 issue / PR 分类、核验并确定下一步；`wayfinder` 面向跨多个会话的大工程，绘制任务、依赖和阻塞地图。<br><strong>大白话：</strong>小问题先分诊，大工程先画路线图。 |
 | `improve-codebase-architecture` | 扫描代码库中的架构问题和改进机会，输出分析与行动建议。<br><strong>大白话：</strong>给整个代码库做一次体检，告诉你哪里最值得先改。 |
 | `setup-matt-pocock-skills` | 初始化 Atom skills 使用的 tracker、标签和领域文档布局。<br><strong>大白话：</strong>首次安装向导，通常只需要运行一次。 |
+
+完整清单以 [`catalog.json`](./catalog.json) 为准（共 32 条 Matt 源条目，含 `code-review`、`tdd`、`wizard`、`teach`、`writing-*` 等）；由 catalog 从上游 `mattpocock/skills` 按名称安装，本仓库不维护副本。
 | `grilling` → `grill-me` → `grill-with-docs` | `grilling` 通用挑刺，`grill-me` 通过连续追问深入压力测试，`grill-with-docs` 还会把结论整理成 ADR、术语表等文档。<br><strong>大白话：</strong>从“帮我找漏洞”，升级到“追问到底”，最后再把结论写成正式文件。 |
 
 ### 英语语法 · 旋元佑《语法俱乐部》

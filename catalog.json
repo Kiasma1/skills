@@ -374,6 +374,222 @@
       "group": "英语语法 · 旋元佑《语法俱乐部》",
       "enabled": true,
       "note": "六类倒装诊断与修辞动机"
+    },
+    {
+      "name": "code-review",
+      "source": "mattpocock/skills",
+      "path": "skills/code-review/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "双轴审查 (标准/规格) 并行子代理"
+    },
+    {
+      "name": "codebase-design",
+      "source": "mattpocock/skills",
+      "path": "skills/codebase-design/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "deep module 设计词汇"
+    },
+    {
+      "name": "diagnosing-bugs",
+      "source": "mattpocock/skills",
+      "path": "skills/diagnosing-bugs/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "难 bug 诊断循环"
+    },
+    {
+      "name": "domain-modeling",
+      "source": "mattpocock/skills",
+      "path": "skills/domain-modeling/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "领域模型与 ubiquitous language"
+    },
+    {
+      "name": "resolving-merge-conflicts",
+      "source": "mattpocock/skills",
+      "path": "skills/resolving-merge-conflicts/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "合并冲突解决"
+    },
+    {
+      "name": "tdd",
+      "source": "mattpocock/skills",
+      "path": "skills/tdd/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "红绿重构测试驱动开发"
+    },
+    {
+      "name": "wizard",
+      "source": "mattpocock/skills",
+      "path": "skills/wizard/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "交互式 bash 向导生成"
+    },
+    {
+      "name": "loop-me",
+      "source": "mattpocock/skills",
+      "path": "skills/loop-me/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "工作流规格 grilling"
+    },
+    {
+      "name": "setup-ts-deep-modules",
+      "source": "mattpocock/skills",
+      "path": "skills/setup-ts-deep-modules/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "TS deep modules 脚手架"
+    },
+    {
+      "name": "writing-beats",
+      "source": "mattpocock/skills",
+      "path": "skills/writing-beats/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "写作节拍"
+    },
+    {
+      "name": "writing-fragments",
+      "source": "mattpocock/skills",
+      "path": "skills/writing-fragments/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "写作片段"
+    },
+    {
+      "name": "writing-shape",
+      "source": "mattpocock/skills",
+      "path": "skills/writing-shape/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "写作结构"
+    },
+    {
+      "name": "git-guardrails-claude-code",
+      "source": "mattpocock/skills",
+      "path": "skills/git-guardrails-claude-code/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "git 危险命令拦截 hooks"
+    },
+    {
+      "name": "migrate-to-shoehorn",
+      "source": "mattpocock/skills",
+      "path": "skills/migrate-to-shoehorn/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "as 断言迁移 shoehorn"
+    },
+    {
+      "name": "scaffold-exercises",
+      "source": "mattpocock/skills",
+      "path": "skills/scaffold-exercises/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "练习目录脚手架"
+    },
+    {
+      "name": "setup-pre-commit",
+      "source": "mattpocock/skills",
+      "path": "skills/setup-pre-commit/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "Husky pre-commit 配置"
+    },
+    {
+      "name": "teach",
+      "source": "mattpocock/skills",
+      "path": "skills/teach/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "可教性原则审查"
+    },
+    {
+      "name": "to-questionnaire",
+      "source": "mattpocock/skills",
+      "path": "skills/to-questionnaire/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "问卷化提取"
+    },
+    {
+      "name": "design-an-interface",
+      "source": "Kiasma1/skills",
+      "path": "skills/design-an-interface/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "接口设计多方案 (上游已移除的早期版本, Kiasma1 托管)"
+    },
+    {
+      "name": "qa",
+      "source": "Kiasma1/skills",
+      "path": "skills/qa/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "交互式 QA 会话 (上游已移除的早期版本, Kiasma1 托管)"
+    },
+    {
+      "name": "request-refactor-plan",
+      "source": "Kiasma1/skills",
+      "path": "skills/request-refactor-plan/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "重构计划访谈 (上游已移除的早期版本, Kiasma1 托管)"
+    },
+    {
+      "name": "ubiquitous-language",
+      "source": "Kiasma1/skills",
+      "path": "skills/ubiquitous-language/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "领域语言维护 (上游已移除的早期版本, Kiasma1 托管)"
+    },
+    {
+      "name": "batch-grill-me",
+      "source": "Kiasma1/skills",
+      "path": "skills/batch-grill-me/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "全前沿批量 grilling (来源: mattpocock 系, 上游无此条目, Kiasma1 托管)"
+    },
+    {
+      "name": "edit-article",
+      "source": "Kiasma1/skills",
+      "path": "skills/edit-article/SKILL.md",
+      "group": "其他专项",
+      "enabled": true,
+      "note": "文章结构编辑 (来源不明, Kiasma1 托管)"
+    },
+    {
+      "name": "i-have-adhd",
+      "source": "Kiasma1/skills",
+      "path": "skills/i-have-adhd/SKILL.md",
+      "group": "其他专项",
+      "enabled": true,
+      "note": "ADHD 输出风格 (自建, 全局 AGENTS.md 引用)"
+    },
+    {
+      "name": "obsidian-vault",
+      "source": "Kiasma1/skills",
+      "path": "skills/obsidian-vault/SKILL.md",
+      "group": "其他专项",
+      "enabled": true,
+      "note": "Obsidian 笔记管理 (自建, 含个人 vault 路径)"
+    },
+    {
+      "name": "writing-great-skills",
+      "source": "Kiasma1/skills",
+      "path": "skills/writing-great-skills/SKILL.md",
+      "group": "工程与协作 · Matt Pocock",
+      "enabled": true,
+      "note": "写作技能编写 (mattpocock 系, 上游现无此条目, Kiasma1 托管)"
     }
   ]
 }
