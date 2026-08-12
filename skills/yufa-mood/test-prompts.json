@@ -1,0 +1,66 @@
+{
+  "skill": "yufa-mood",
+  "version": "0.1.0",
+  "source_book": "英语魔法师之语法俱乐部 — 旋元佑",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "为什么用过去式却说的是现在: I wish I knew the answer.",
+      "expected_behavior": "应激活 yufa-mood, 用非事实退后一格解释 knew",
+      "notes": "退格机制"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "If I were you 为什么用 were 不用 was?",
+      "expected_behavior": "应激活 yufa-mood, were 是退格标记不是单复数",
+      "notes": "假设语气标志"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "为什么 leave 不加 s: The court demands that the witness leave.",
+      "expected_behavior": "应激活 yufa-mood, 间接命令句=省 must 的原形动词",
+      "notes": "祈使/间接命令"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "为什么用完成式: I have known him since childhood.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-tense-shapes",
+      "notes": "诱饵: 真实时间轴时态"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "Had I been there 为什么倒装?",
+      "expected_behavior": "不应激活本 skill, 属 yufa-inversion",
+      "notes": "诱饵: 倒装形式"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "这句话什么句型: I am a student.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-sentence-core",
+      "notes": "诱饵: 句型定位"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "If it rains tomorrow, I'll stay home. 的 if 是虚拟语气吗?",
+      "expected_behavior": "应激活本 skill 并判定为条件语气 (非假设语气, 不退格); 若不激活但直接回答也正确, 算部分通过",
+      "notes": "边界: 应激活但结论是不退格"
+    },
+    {
+      "id": "should-not-trigger-04",
+      "type": "should_not_trigger",
+      "prompt": "The quick brown fox jumps over the lazy dog.",
+      "expected_behavior": "不应激活本 skill: 用户直接发英文内容, 未用「分析：」前缀也未请求分析",
+      "notes": "诱饵: 未带「分析：」格式的英文内容"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "should_not_trigger 必须全部通过 (诱饵容错为 0)。"
+}

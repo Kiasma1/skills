@@ -1,0 +1,66 @@
+{
+  "skill": "yufa-clause-types",
+  "version": "0.1.0",
+  "source_book": "英语魔法师之语法俱乐部 — 旋元佑",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "Whoever wins the election, taxes will rise. 的 whoever 是什么从句?",
+      "expected_behavior": "应激活 yufa-clause-types, 主句完整缺名词? 不缺→no matter who 让步副词从句",
+      "notes": "wh-ever 判定"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "这个 that 能不能省: I know that you are right.",
+      "expected_behavior": "应激活 yufa-clause-types, 宾语位置省后清楚→可省",
+      "notes": "that 省略"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "这句话的关系从句怎么拆: The man who bears a lot of responsibility is my uncle.",
+      "expected_behavior": "应激活 yufa-clause-types, 找先行词 the man 与交叉元素 he→who",
+      "notes": "关系从句拆分"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "这句话的主干: The man is a president.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-sentence-core",
+      "notes": "诱饵: 主干"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "这个 V-ing 从哪个从句来: Feeling tired, he went to bed.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-reduce-clauses (已简化)",
+      "notes": "诱饵: 简化溯源"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "这句为什么倒装: The President is a man on whom falls a heavy responsibility.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-inversion",
+      "notes": "诱饵: 倒装"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "What I need is a break. 的 what 是什么从句?",
+      "expected_behavior": "应激活本 skill 判为主句缺名词→名词从句; 同时承认 what=先行词省略的关系从句视角, 两视角并存",
+      "notes": "边界: 名词从句与关系从句的双重视角"
+    },
+    {
+      "id": "should-not-trigger-04",
+      "type": "should_not_trigger",
+      "prompt": "The quick brown fox jumps over the lazy dog.",
+      "expected_behavior": "不应激活本 skill: 用户直接发英文内容, 未用「分析：」前缀也未请求分析",
+      "notes": "诱饵: 未带「分析：」格式的英文内容"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "should_not_trigger 必须全部通过 (诱饵容错为 0)。"
+}

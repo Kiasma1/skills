@@ -8,10 +8,10 @@ import { loadCatalog } from "../extensions/kiasma-skills-core.js";
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const catalogPath = join(root, "catalog.json");
 
-test("catalog is valid, unique, and contains only the 39 active installable skills", async () => {
+test("catalog is valid, unique, and contains only the 48 active installable skills", async () => {
 	const catalog = await loadCatalog(catalogPath);
-	assert.equal(catalog.skills.length, 39);
-	assert.equal(new Set(catalog.skills.map((skill) => skill.name)).size, 39);
+	assert.equal(catalog.skills.length, 48);
+	assert.equal(new Set(catalog.skills.map((skill) => skill.name)).size, 48);
 	assert.ok(catalog.skills.every((skill) => skill.enabled));
 
 	const names = new Set(catalog.skills.map((skill) => skill.name));

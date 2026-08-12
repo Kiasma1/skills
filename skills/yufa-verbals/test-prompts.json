@@ -1,0 +1,66 @@
+{
+  "skill": "yufa-verbals",
+  "version": "0.1.0",
+  "source_book": "英语魔法师之语法俱乐部 — 旋元佑",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "这个 singing 是动名词还是分词: Singing is my hobby.",
+      "expected_behavior": "应激活 yufa-verbals, 位置判定: 主语位=动名词",
+      "notes": "位置决定词类"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "为什么 make 后面不加 to: He made me cry.",
+      "expected_behavior": "应激活 yufa-verbals, 使役动词结果确定排除助动词空间",
+      "notes": "原形动词判定"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "disappointed 和 disappointing 怎么选: The news is ___.",
+      "expected_behavior": "应激活 yufa-verbals, 物用 -ing 人用 -ed 的语气线",
+      "notes": "感觉动词分词"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "这句话的主干: The dog is sleeping.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-sentence-core",
+      "notes": "诱饵: 主干定位"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "这个短语从哪个从句来的: The man standing over there is my boss.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-reduce-clauses (溯源)",
+      "notes": "诱饵: 简化溯源"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "为什么加 the: the John Smith 是什么意思?",
+      "expected_behavior": "不应激活本 skill, 属 yufa-noun-determiners",
+      "notes": "诱饵: 冠词"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "I remember seeing her 的 seeing 是什么?",
+      "expected_behavior": "可激活本 skill (toV vs Ving 语气: 事实=看见过) 或 yufa-reduce-clauses (名词从句简化溯源) 皆可, 关键结论: 是动名词/名词类",
+      "notes": "边界: 定性 vs 溯源"
+    },
+    {
+      "id": "should-not-trigger-04",
+      "type": "should_not_trigger",
+      "prompt": "The quick brown fox jumps over the lazy dog.",
+      "expected_behavior": "不应激活本 skill: 用户直接发英文内容, 未用「分析：」前缀也未请求分析",
+      "notes": "诱饵: 未带「分析：」格式的英文内容"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "should_not_trigger 必须全部通过 (诱饵容错为 0)。"
+}

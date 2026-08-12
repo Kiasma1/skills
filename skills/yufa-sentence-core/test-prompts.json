@@ -1,0 +1,66 @@
+{
+  "skill": "yufa-sentence-core",
+  "version": "0.1.0",
+  "source_book": "英语魔法师之语法俱乐部 — 旋元佑",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "这句话是什么句型: The soup tastes bitter.",
+      "expected_behavior": "应激活 yufa-sentence-core, 判定 tastes 为连缀动词、bitter 为补语 (S+V+C)",
+      "notes": "连缀动词判定是核心能力"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "帮我划出主干: John Smith, a war hero, died in World War Two.",
+      "expected_behavior": "应激活 yufa-sentence-core, 划掉 a war hero 和 in World War Two, 留 John Smith died (S+V)",
+      "notes": "主干测试"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "这里的 pretty 是宾语还是补语: I find the dress pretty.",
+      "expected_behavior": "应激活 yufa-sentence-core, 用加 be 检验 (the dress is pretty) 判为宾语补语 (S+V+O+C)",
+      "notes": "宾补检验法"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "为什么用现在完成式: I have known him since childhood.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-tense-shapes",
+      "notes": "诱饵: 时态问题"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "这句为什么倒装: Never have I seen such a mess.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-inversion",
+      "notes": "诱饵: 倒装问题"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "这个 flying 是动名词还是分词: That flying bird is beautiful.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-verbals",
+      "notes": "诱饵: 词性定性问题"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "The story sounds exciting 的 exciting 是什么成分?",
+      "expected_behavior": "应激活本 skill 先定句型 (S+V+C), 词性定性可转 yufa-verbals; 只答一句'补语'或只定性都算部分通过",
+      "notes": "边界: 补语位置的分词, core 与 verbals 交界"
+    },
+    {
+      "id": "should-not-trigger-04",
+      "type": "should_not_trigger",
+      "prompt": "The quick brown fox jumps over the lazy dog.",
+      "expected_behavior": "不应激活本 skill: 用户直接发英文内容, 未用「分析：」前缀也未请求分析",
+      "notes": "诱饵: 未带「分析：」格式的英文内容"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "should_not_trigger 必须全部通过 (诱饵容错为 0)。"
+}

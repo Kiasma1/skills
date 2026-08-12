@@ -146,6 +146,22 @@ pi install git:github.com/Kiasma1/skills
 | `setup-matt-pocock-skills` | 初始化 Atom skills 使用的 tracker、标签和领域文档布局。<br><strong>大白话：</strong>首次安装向导，通常只需要运行一次。 |
 | `grilling` → `grill-me` → `grill-with-docs` | `grilling` 通用挑刺，`grill-me` 通过连续追问深入压力测试，`grill-with-docs` 还会把结论整理成 ADR、术语表等文档。<br><strong>大白话：</strong>从“帮我找漏洞”，升级到“追问到底”，最后再把结论写成正式文件。 |
 
+### 英语语法 · 旋元佑《语法俱乐部》
+
+9 个 skill 由 [cangjie-skill](https://github.com/Kiasma1/cangjie-skill) 从旋元佑《英语魔法师之语法俱乐部》(1998) 蒸馏，用途：用户说「分析：」+ 英文句子时拆解句子结构。仅在显式请求分析时触发。
+
+| Skill | 适用场景 |
+|---|---|
+| [`yufa-sentence-core`](./skills/yufa-sentence-core/) | 「分析：」总入口：五句型定位 S/V/O/C、连缀动词与补语判定。<br><strong>大白话：</strong>拿到句子先找主干，划掉修饰语看它是什么句型。 |
+| [`yufa-noun-determiners`](./skills/yufa-noun-determiners/) | 冠词用"唯一 vs 多个"语义判定，主谓一致数限定词。<br><strong>大白话：</strong>为什么用 the 不用 a，动词为什么是单数，不背规则表。 |
+| [`yufa-tense-shapes`](./skills/yufa-tense-shapes/) | 把 be 当唯一动词，用括弧(简单式)/箭头(完成式)时间形状判时态。<br><strong>大白话：</strong>看时间副词形状选时态，不用背 16 种时态表。 |
+| [`yufa-verbals`](./skills/yufa-verbals/) | 不定词=助动词改写、分词=形容词、位置定词类、及物性词根分析。<br><strong>大白话：</strong>V-ing/to V/V-en 到底是什么词性，一条语气线一条词类线搞定。 |
+| [`yufa-mood`](./skills/yufa-mood/) | 四种语气真假/时间两轴，假设语气"退后一格"，间接命令句原形动词。<br><strong>大白话：</strong>为什么用过去式却说现在的事，demand 后面为什么不加 -s。 |
+| [`yufa-clause-types`](./skills/yufa-clause-types/) | 三大从句按位置分类、关系词=内含字眼改写、wh-ever 双重身份、对等对称。<br><strong>大白话：</strong>什么从句不看引导词看位置；whoever 是名词还是让步，看主句缺不缺名词。 |
+| [`yufa-reduce-clauses`](./skills/yufa-reduce-clauses/) | 简化从句三步减法（全书顶点）：删连词、删重复主语、删 be；有助动词改 to V，无则改 V-ing。<br><strong>大白话：</strong>长难句全是"减"出来的，逆推三步还原出原从句。 |
+| [`yufa-reduce-restore`](./skills/yufa-reduce-restore/) | 简化句还原为完整从句、连词去留按清楚性判定、before/after/since 介系词化、悬荡修饰语。<br><strong>大白话：</strong>这个分词短语省略了什么？删掉连词会不会被读成另一个意思？ |
+| [`yufa-inversion`](./skills/yufa-inversion/) | 六类倒装（比较级/关系从句/假设语气/引用句/否定副词/地方副词）按"距离与清楚性"动机诊断。<br><strong>大白话：</strong>为什么倒装？让主语和动词靠近的修辞手术，不是规则。 |
+
 ### 其他专项
 
 | Skill | 用途 | 来源 |

@@ -1,0 +1,66 @@
+{
+  "skill": "yufa-reduce-clauses",
+  "version": "0.1.0",
+  "source_book": "英语魔法师之语法俱乐部 — 旋元佑",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "The man standing over there is my boss. 的 standing 怎么来的?",
+      "expected_behavior": "应激活 yufa-reduce-clauses, 逆推: who is standing → 删 who + is → standing",
+      "notes": "三步减法逆推"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "为什么这句话没有连词: It is common courtesy to wear black while attending a funeral.",
+      "expected_behavior": "应激活 yufa-reduce-clauses, one should wear → 删 one + should 改 to → to wear; while one attends → while attending",
+      "notes": "空洞主语+助动词改写"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "Beer chilled to 6°C 里的 chilled 是从哪个从句简化来的?",
+      "expected_behavior": "应激活 yufa-reduce-clauses, that is chilled → 删 that + is → 留 V-en",
+      "notes": "形容词从句简化"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "这个 singing 是什么词性: Singing is my hobby.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-verbals (定性非溯源)",
+      "notes": "诱饵: 词性"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "这句话什么句型: Birds eat worms.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-sentence-core",
+      "notes": "诱饵: 简单句"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "为什么加 the: the Alps 的山脉冠词怎么讲?",
+      "expected_behavior": "不应激活本 skill, 属 yufa-noun-determiners",
+      "notes": "诱饵: 冠词"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "Considering his age, he did well. 的 considering 怎么还原?",
+      "expected_behavior": "可激活本 skill, 但应指出习语化表达还原失真 (直接说明习语义); 若强行还原出 when we consider 也可接受",
+      "notes": "边界: 习语化简化的还原极限"
+    },
+    {
+      "id": "should-not-trigger-04",
+      "type": "should_not_trigger",
+      "prompt": "The quick brown fox jumps over the lazy dog.",
+      "expected_behavior": "不应激活本 skill: 用户直接发英文内容, 未用「分析：」前缀也未请求分析",
+      "notes": "诱饵: 未带「分析：」格式的英文内容"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "should_not_trigger 必须全部通过 (诱饵容错为 0)。"
+}

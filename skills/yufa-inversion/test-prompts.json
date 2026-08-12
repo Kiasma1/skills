@@ -1,0 +1,66 @@
+{
+  "skill": "yufa-inversion",
+  "version": "0.1.0",
+  "source_book": "英语魔法师之语法俱乐部 — 旋元佑",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "Never have I seen such a mess. 为什么倒装?",
+      "expected_behavior": "应激活 yufa-inversion, never 前移强调→倒装",
+      "notes": "否定副词倒装"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "Girls like cats more than do boys. 为什么有 do?",
+      "expected_behavior": "应激活 yufa-inversion, do 不能省 (消歧) + 倒装让 do 与 like cats 靠近",
+      "notes": "比较级倒装"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "Had I been there, I could have done something. 这个语序是怎么来的? had 为什么在 I 前面?",
+      "expected_behavior": "应激活 yufa-inversion, 删 if + had 前移顶替连词",
+      "notes": "假设语气倒装"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "为什么用 were: If I were you.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-mood (退格机制)",
+      "notes": "诱饵: 语气"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "这句话的从句类型: Whoever wins the election, taxes will rise.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-clause-types",
+      "notes": "诱饵: 从句识别"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "这句话的主干: There is a book on the desk.",
+      "expected_behavior": "不应激活本 skill, There 存在句不是修辞倒装, 属 yufa-sentence-core",
+      "notes": "诱饵: There 句型"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "Hardly anyone knew him. 为什么不倒装?",
+      "expected_behavior": "应激活本 skill 并判定不倒装 (hardly 修饰主语, 未前移); 若不激活但答对机制, 算部分通过",
+      "notes": "边界: 应激活但结论是不倒装"
+    },
+    {
+      "id": "should-not-trigger-04",
+      "type": "should_not_trigger",
+      "prompt": "The quick brown fox jumps over the lazy dog.",
+      "expected_behavior": "不应激活本 skill: 用户直接发英文内容, 未用「分析：」前缀也未请求分析",
+      "notes": "诱饵: 未带「分析：」格式的英文内容"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "should_not_trigger 必须全部通过 (诱饵容错为 0)。"
+}

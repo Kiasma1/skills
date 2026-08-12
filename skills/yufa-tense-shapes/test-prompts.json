@@ -1,0 +1,66 @@
+{
+  "skill": "yufa-tense-shapes",
+  "version": "0.1.0",
+  "source_book": "英语魔法师之语法俱乐部 — 旋元佑",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "为什么用完成式: I have lived here since 2020.",
+      "expected_behavior": "应激活 yufa-tense-shapes, 用 since 箭头形状指向 now 解释",
+      "notes": "箭头=完成式"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "was being questioned in court 这个时态怎么拆?",
+      "expected_behavior": "应激活 yufa-tense-shapes, was 为动词 (过去简单式), being questioned 为形容词补语",
+      "notes": "be 当唯一动词"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "为什么 in 1979 用过去简单式: The U.S. established diplomatic relations in 1979.",
+      "expected_behavior": "应激活 yufa-tense-shapes, 括弧形状在 now 左边=过去简单式",
+      "notes": "括弧=简单式"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "这句话什么句型: John Smith was a soldier.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-sentence-core",
+      "notes": "诱饵: 句型定位"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "为什么用 were 却说的是现在: If I were you, I would go.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-mood (非事实退格)",
+      "notes": "诱饵: 语气退格不是时间轴"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "这句为什么倒装: Had I been there, I could have helped.",
+      "expected_behavior": "不应激活本 skill, 属 yufa-inversion",
+      "notes": "诱饵: 倒装形式"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "It's gone 是被动语态吗? 为什么不是 is went?",
+      "expected_behavior": "应激活本 skill (be 当动词 + 完成补语) 或 yufa-verbals (分词=形容词) 皆可, 关键结论: 不是被动",
+      "notes": "边界: 时态拆解与分词定性交界"
+    },
+    {
+      "id": "should-not-trigger-04",
+      "type": "should_not_trigger",
+      "prompt": "The quick brown fox jumps over the lazy dog.",
+      "expected_behavior": "不应激活本 skill: 用户直接发英文内容, 未用「分析：」前缀也未请求分析",
+      "notes": "诱饵: 未带「分析：」格式的英文内容"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "should_not_trigger 必须全部通过 (诱饵容错为 0)。"
+}

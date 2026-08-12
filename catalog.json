@@ -302,6 +302,78 @@
       "path": "SKILL.md",
       "group": "其他专项",
       "enabled": true
+    },
+    {
+      "name": "yufa-sentence-core",
+      "source": "Kiasma1/skills",
+      "path": "skills/yufa-sentence-core/SKILL.md",
+      "group": "英语语法 · 旋元佑《语法俱乐部》",
+      "enabled": true,
+      "note": "旋元佑五句型主干定位与补语判定 (「分析：」入口)"
+    },
+    {
+      "name": "yufa-noun-determiners",
+      "source": "Kiasma1/skills",
+      "path": "skills/yufa-noun-determiners/SKILL.md",
+      "group": "英语语法 · 旋元佑《语法俱乐部》",
+      "enabled": true,
+      "note": "冠词唯一vs多个语义与主谓一致"
+    },
+    {
+      "name": "yufa-tense-shapes",
+      "source": "Kiasma1/skills",
+      "path": "skills/yufa-tense-shapes/SKILL.md",
+      "group": "英语语法 · 旋元佑《语法俱乐部》",
+      "enabled": true,
+      "note": "括弧/箭头时间形状判时态"
+    },
+    {
+      "name": "yufa-verbals",
+      "source": "Kiasma1/skills",
+      "path": "skills/yufa-verbals/SKILL.md",
+      "group": "英语语法 · 旋元佑《语法俱乐部》",
+      "enabled": true,
+      "note": "不定词=助动词改写、分词=形容词、位置定词类"
+    },
+    {
+      "name": "yufa-mood",
+      "source": "Kiasma1/skills",
+      "path": "skills/yufa-mood/SKILL.md",
+      "group": "英语语法 · 旋元佑《语法俱乐部》",
+      "enabled": true,
+      "note": "四种语气与假设语气退后一格"
+    },
+    {
+      "name": "yufa-clause-types",
+      "source": "Kiasma1/skills",
+      "path": "skills/yufa-clause-types/SKILL.md",
+      "group": "英语语法 · 旋元佑《语法俱乐部》",
+      "enabled": true,
+      "note": "三大从句按位置分类与对等对称"
+    },
+    {
+      "name": "yufa-reduce-clauses",
+      "source": "Kiasma1/skills",
+      "path": "skills/yufa-reduce-clauses/SKILL.md",
+      "group": "英语语法 · 旋元佑《语法俱乐部》",
+      "enabled": true,
+      "note": "简化从句三步减法 (全书顶点)"
+    },
+    {
+      "name": "yufa-reduce-restore",
+      "source": "Kiasma1/skills",
+      "path": "skills/yufa-reduce-restore/SKILL.md",
+      "group": "英语语法 · 旋元佑《语法俱乐部》",
+      "enabled": true,
+      "note": "还原验证与连词去留"
+    },
+    {
+      "name": "yufa-inversion",
+      "source": "Kiasma1/skills",
+      "path": "skills/yufa-inversion/SKILL.md",
+      "group": "英语语法 · 旋元佑《语法俱乐部》",
+      "enabled": true,
+      "note": "六类倒装诊断与修辞动机"
     }
   ]
 }
