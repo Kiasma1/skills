@@ -93,6 +93,22 @@
       "note": "仓库内置：深度系统分析"
     },
     {
+      "name": "dao-skill",
+      "source": "Kiasma1/skills",
+      "path": "skills/dao-skill/SKILL.md",
+      "group": "自建与维护",
+      "enabled": true,
+      "note": "仓库内置：Agent Skill 元设计器，从模糊需求归根并生成可运行 Skill"
+    },
+    {
+      "name": "eli5",
+      "source": "Kiasma1/skills",
+      "path": "skills/eli5/SKILL.md",
+      "group": "自建与维护",
+      "enabled": true,
+      "note": "仓库内置：像给 5 岁小孩解释一样讲透一个主题"
+    },
+    {
       "name": "leader",
       "source": "KKKKhazix/khazix-skills",
       "path": "leader/SKILL.md",

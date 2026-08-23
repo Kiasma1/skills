@@ -1,6 +1,6 @@
 # AI Agent Skills 与生态工具清单
 
-> 最后更新：2026-08-13（中国标准时间）
+> 最后更新：2026-08-23（中国标准时间）
 > 维护者：[@Kiasma1](https://github.com/Kiasma1)
 
 这是我的 Agent 能力索引：记录我拥有的项目、当前可用的 skills，以及支撑它们的工具。按任务取用，而不是追求安装数量。
@@ -91,6 +91,8 @@ pi install git:github.com/Kiasma1/skills
 | `sansheng-distill` | 将书籍、视频或播客蒸馏成有来源的可执行知识。<br><strong>大白话：</strong>替你啃长内容，最后交付一份有出处、能复用的精华。 |
 | `distill-information` | 对长文、会议记录、数据报告与视频逐字稿进行信息降噪、逻辑拆解和因果可视化。<br><strong>大白话：</strong>滤掉营销话术和重复表达，只留下事实、推导、证据缺口与一个值得行动的尖锐问题。 |
 | `system-logic-architect` | 对个人行为、社会互动、组织激励和复杂决策做四层系统拆解：现象、归因、预测、决策。<br><strong>大白话：</strong>不安慰、不玄学，直接把行为背后的机制、后续走势和对冲策略列出来。 |
+| [`dao-skill`](./skills/dao-skill/) | Agent Skill 元设计器：从模糊需求归根，设计、生成、审计、优化或进化可运行 Skill。<br><strong>大白话：</strong>你说“我想做个 skill”，它先追问根问题，再生成最小可用的 Skill 工件。 |
+| [`eli5`](./skills/eli5/) | 用大图少字的方式把一个主题讲给完全不懂的人听。<br><strong>大白话：</strong>/eli5 量子纠缠 → 一张图几句话讲明白，不堆术语。 |
 | `leader` | 先实测代码库并补充必要调研，再把一句话想法写成不超过 4000 字符、可直接交给 agent 独立执行的目标任务书，包含边界、验收、防作弊与断点续跑。<br><strong>大白话：</strong>你只管说想做什么，它负责查清情况、问几个关键问题，再写出一份可以直接复制给 AI 开工并用来验收的任务书。<br><strong>来源：</strong>[KKKKhazix/khazix-skills · leader](https://github.com/KKKKhazix/khazix-skills/tree/main/leader)。 |
 
 ### AI 短剧制作 · shuohao-skills
