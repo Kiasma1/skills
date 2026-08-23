@@ -62,6 +62,20 @@ pi install git:github.com/Kiasma1/skills
 
 ---
 
+## 一键同步到所有 Agent（Windows / PowerShell）
+
+```powershell
+irm https://raw.githubusercontent.com/Kiasma1/skills/main/sync-skills.ps1 | iex
+```
+
+在任意机器的任意目录运行一次即可：脚本读取 [`catalog.json`](catalog.json)，把所有仓库内置 Skill（`source` 为 `Kiasma1/skills` 的条目）覆盖同步到本机已存在的 `~/.agents/skills`、`~/.codex/skills`、`~/.claude/skills`；三个目录都不存在时创建 `~/.agents/skills` 共享目录。外部来源 Skill（Matt Pocock、Emil 等）继续用 `/kiasma-skills sync` 或各自上游渠道管理。
+
+新增 Agent 支持时，只需在 `sync-skills.ps1` 的 `$targets` 列表里加一行路径。
+
+> omp 等插件市场型工具不走 skills 目录约定，需在其 marketplace 配置里指向本仓库；其余读取 `~/.agents/skills` 的工具无需任何配置即可使用同步结果。
+
+---
+
 ## 我的资产
 
 | 项目 | 状态 | 用途 |
